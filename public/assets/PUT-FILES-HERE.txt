@@ -1,0 +1,6 @@
+Put your files here:
+  profile.jpg|png|webp
+  resume.pdf
+  certificate-aws.jpg|png|webp
+  certificate-nptel.jpg|png|webp
+Then run: npm run build
